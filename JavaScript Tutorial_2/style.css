@@ -1,0 +1,74 @@
+/* .heading{
+    color:blue;
+    background-color: yellow;
+}
+body{
+    background-color: pink;
+}
+button{
+    background-color: blue;
+    color: white;
+} */
+
+/* #myId{
+    color:blue;
+    background-color: pink;
+}
+.myClass{
+    color:white;
+    background-color: green;
+}
+p{
+    color: white;
+    background-color: red;
+} */
+
+/* img{
+    border:2px solid black;
+    margin: 5px;
+} */
+
+/* .box{
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    margin: 5px;
+    text-align: center;
+    background-color: green;
+    color: white;
+} */
+
+/* #box{
+    height: 200px;
+    width: 100px;
+    background-color: dodgerblue;
+    color:white;
+    border: 1px solid black;
+} */
+
+/* .content{
+    color:red;
+}
+
+.newClass{
+    background-color: green;   
+} */
+
+/* chapter 8 */
+
+div{
+    height: 100px;
+    width: 100px;
+    background-color: dodgerblue;
+    color: white;
+    border: 1px solid black;
+}
+ .dark{
+    background-color: black;
+    color: white;
+ }
+
+ .light{
+    background-color: white;
+    color: black;
+ }
